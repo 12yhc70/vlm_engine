@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+*.obj
+*.exe
+*.pdb
+*.lib
+*.dll
+
+# Model weights, TensorRT engines, and binary dumps (multi-GB)
+models/
+artifacts/
+*.engine
+*.onnx
+*.bin
+*.safetensors
+
+# IDE & Python caches
+.vscode/
+__pycache__/
+*.pyc
